@@ -1,0 +1,11 @@
+{
+    "archive_directory": "C:/Users/urban/OneDrive/Desktop/Drone Test/Archive",
+    "proxy_directory": "D:/Drone Archive/Proxy",
+    "verify_files": true,
+    "generate_proxies": false,
+    "proxy_resolution": "1920x1000p",
+    "rename_formate": "{project}_{date}_{camera}",
+    "log_level": "INFO",
+    "delete_originals": false,
+    "delete_proxies": false
+}
